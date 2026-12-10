@@ -25,7 +25,7 @@ The report says we trained on 720 question and answer pairs. Because the data de
 
 ## Results
 
-From the report, BLEU on our test set:
+BLEU scores as reported in our write up:
 
 | Model | BLEU |
 |---|---|
