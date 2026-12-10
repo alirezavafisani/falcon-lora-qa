@@ -1,0 +1,18 @@
+beautifulsoup4
+requests
+lxml
+nltk
+pandas
+openpyxl
+scikit-learn
+joblib
+gdown==4.6.3
+torch==2.1.0
+bitsandbytes
+transformers @ git+https://github.com/huggingface/transformers.git@e03a9cc
+peft @ git+https://github.com/huggingface/peft.git@42a184f
+accelerate @ git+https://github.com/huggingface/accelerate.git@c9fbb71
+datasets==2.12.0
+loralib==0.1.1
+einops==0.6.1
+huggingface_hub
